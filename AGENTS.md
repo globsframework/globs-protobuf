@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to AI coding agents (Claude Code, Codex, Vibe, …) when working with code in this repository.
 
 ## What this module is
 
@@ -10,7 +10,7 @@ metamodel object) to/from the **protobuf wire format directly** — it does not 
 only: the tests generate `EchoRequest` from `src/test/proto/echo.proto` and assert byte-for-byte interoperability in
 both directions (write a Glob → parse with protobuf-java; write with protobuf-java → read into a Glob).
 
-The parent workspace `../CLAUDE.md` describes how the repos relate; read it for the ecosystem conventions.
+The parent workspace `../AGENTS.md` describes how the repos relate; read it for the ecosystem conventions.
 
 ## Build & test
 
